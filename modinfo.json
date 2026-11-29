@@ -1,0 +1,16 @@
+{
+  "type": "Code",
+  "name": "MapDistNerf",
+  "modid": "mapdistnerf",
+  "version": "1.0.0",
+  "description": "Limit the map distance independently from the view distance",
+  "authors": [
+    "Gingeh"
+  ],
+  "side": "Universal",
+  "requiredOnClient": true,
+  "requiredOnServer": false,
+  "dependencies": {
+    "game": "1.22.7"
+  }
+}
